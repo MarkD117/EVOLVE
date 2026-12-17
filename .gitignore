@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+artifacts/
+*.log
+.playwright/
+.vite/
+*.tsbuildinfo
+.npm-cache/
