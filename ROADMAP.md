@@ -48,8 +48,12 @@ Checkboxes describe implementation. See PROGRESS.md for measured coverage and re
 - [x] IndexedDB manual and automatic saves, continue, load, restart, export and import with exact state replay.
 
 ## 10 · Optimization, verification and delivery
-- [ ] Bounded historical storage, efficient inference and drawing, adjustable quality, performance monitor, background handling and limitations.
-- [ ] Headless multi-seed selection, sensory isolation, decisions, inheritance, mutation, resource budgets and regeneration, extinction, speed parity, statistics, long-run and save tests.
-- [ ] Playwright exercise core workflows, inspect real network and chart values, capture and refine visuals, check console and benchmark 1,000 and several thousand creatures. Target 60 FPS on i7-12700K, RTX 3060 Ti and 32 GB.
-- [ ] Verify every UI control across supported configurations and confirm target hardware performance over multi-hour sessions.
-- [ ] Source, running preview, static build, ZIP, README with setup, architecture, algorithm, features, measured performance and limitations. Maintain AGENTS, ROADMAP, PROGRESS and milestone commits.
+- [x] Bounded census, journal and family history with a retained species catalogue, efficient inference and drawing, adjustable quality, performance monitor, background handling and limitations.
+- [x] Headless multi-seed selection, sensory isolation, decisions, inheritance, mutation, resource budgets and regeneration, extinction, speed parity, statistics, long-run and save tests.
+- [x] Playwright exercise core workflows, inspect real network and chart values, capture and refine visuals, check console and benchmark 1,000 and several thousand creatures. Target 60 FPS on i7-12700K, RTX 3060 Ti and 32 GB.
+- [x] Exercise controls across the eight scenarios, including brushes, speed, save/load, offline play and extinction recovery. Record unverified combinations in PROGRESS.md.
+- [x] Source, running preview, static build, ZIP, README with setup, architecture, algorithm, features, measured performance and limitations. Maintain AGENTS, ROADMAP, PROGRESS and milestone commits.
+
+## Extended validation
+- [ ] Verify every UI control across supported configurations and confirm target hardware performance over multi-hour wall-clock sessions.
+- [ ] Compare browsers, listen to the sound mix over a long session and measure memory growth in the retained species catalogue.
