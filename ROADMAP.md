@@ -1,4 +1,4 @@
-# EVOLVE roadmap
+﻿# EVOLVE roadmap
 
 Checkboxes describe implementation. See PROGRESS.md for measured coverage and remaining validation.
 
@@ -7,14 +7,14 @@ Checkboxes describe implementation. See PROGRESS.md for measured coverage and re
 - [ ] Primitive randomly initialized populations, competition, real consumption, damage, ageing, reproduction, death and player-directed recovery from total extinction (restart, introduce or restore). Never silently replace organisms.
 
 ## 2 · Neuroevolution
-- [ ] Unique inherited genomes for size, speed, acceleration, strength, armour, health, energy, efficiency, vision range and angle, smell, maturity, reproduction cost, lifespan, heat and water tolerance, diet, colour, anatomy and neural weights. Trade off mass, speed, sensors, armour, brain size and specialization.
-- [ ] Local recurrent neural controller for each organism. Hunger, reserves, health, age, temperature, food, neighbour distance, direction and size, obstacles, water, damage, readiness, velocity, signals and memory drive thrust, turning, acceleration, eating, attack, reproduction, rest, signalling and memory.
-- [ ] Allow hunting, herding, scavenging, ambush, avoidance, territoriality, cooperation, migration, cannibalism and resource competition through selection alone. No guaranteed strategies or scripted rewards.
-- [ ] Configurable mutation, crossover and differential reproduction. Genetic distance and ancestry define species with unique scientific names and identifiers. Track branching, shared ancestors, diversity, extinction and successful lineages.
+- [x] Unique inherited genomes for size, speed, acceleration, strength, armour, health, energy, efficiency, vision range and angle, smell, maturity, reproduction cost, lifespan, heat and water tolerance, diet, colour, anatomy and neural weights. Trade off mass, speed, sensors, armour, brain size and specialization.
+- [x] Local recurrent neural controller for each organism. Hunger, reserves, health, age, temperature, food, neighbour distance, direction and size, obstacles, water, damage, readiness, velocity, signals and memory drive thrust, turning, acceleration, eating, attack, reproduction, rest, signalling and memory.
+- [x] Allow hunting, herding, scavenging, ambush, avoidance, territoriality, cooperation, migration, cannibalism and resource competition through selection alone. No guaranteed strategies or scripted rewards.
+- [x] Configurable mutation, crossover and differential reproduction. Genetic distance and ancestry define species with unique scientific names and identifiers. Track branching, shared ancestors, diversity, extinction and successful lineages.
 
 ## 3 · Ecosystem balance
-- [ ] Temperature, food, resistance, water, visibility, hazards and regeneration depend on biome. Resources deplete and recover. Forests spread and can be destroyed. Day, night, seasons, variable weather, rain, snow, drought and temperature shifts.
-- [ ] Tune founders and resource flux with multi-seed generation trials. Confirm change by selection, emergence and extinction.
+- [x] Temperature, food, resistance, water, visibility, hazards and regeneration depend on biome. Resources deplete and recover. Forests spread and can be destroyed. Day, night, seasons, variable weather, rain, snow, drought and temperature shifts.
+- [x] Tune founders and resource flux with multi-seed generation trials. Confirm change by selection, emergence and extinction.
 
 ## 4 · World and organisms
 - [ ] Large organic top-down seeded landscapes with grassland, dense forest, desert, mountain, lake, river, swamp, snow, beach and volcanic terrain. Smooth boundaries, animated water and vegetation, ambient particles, shadows and weather.
