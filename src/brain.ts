@@ -10,10 +10,8 @@ import {
   temp,
   capacity,
   health,
-  mass,
   maturity,
   lifespan,
-  TAU,
 } from "./model";
 import { at } from "./environment";
 const IN = inputs.length;
@@ -25,7 +23,8 @@ export function think(c: Life) {
   input[17] = 1;
   for (let j = 0; j < n; j++) {
     const start = j * (IN + 1);
-    let sum = hidden[j] * w[start + IN];
+    c.previous[j] = hidden[j];
+    let sum = c.previous[j] * w[start + IN];
     for (let i = 0; i < IN; i++) sum += input[i] * w[start + i];
     hidden[j] = j < h ? Math.tanh(sum) : 0;
   }

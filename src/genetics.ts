@@ -195,6 +195,7 @@ export function spawn(
     star: false,
     input: inputs.map(() => 0),
     hidden: Array(n).fill(0),
+    previous: Array(n).fill(0),
     out: outputs.map(() => 0),
     pain: 0,
     action: "Idle",

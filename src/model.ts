@@ -178,6 +178,7 @@ export type Life = Genome &
     star: boolean;
     input: number[];
     hidden: number[];
+    previous: number[];
     out: number[];
     pain: number;
     action: string;

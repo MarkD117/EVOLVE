@@ -1,6 +1,34 @@
 {
-  "name":"evolve-alife","version":"1.0.0","private":true,"type":"module",
-  "scripts":{"dev":"vite","build":"tsc --noEmit && vite build --base=./","preview":"vite preview","test":"tsx --test tests/*.test.ts","soak":"tsx tests/soak.ts","browser":"node tests/browser.mjs"},
-  "dependencies":{"react":"^19.2.0","react-dom":"^19.2.0","lucide-react":"^0.562.0","@fontsource-variable/space-grotesk":"^5.2.0","@fontsource-variable/inter":"^5.2.0"},
-  "devDependencies":{"@types/react":"^19.2.0","@types/react-dom":"^19.2.0","vite":"^7.3.0","typescript":"^5.9.0","playwright":"^1.57.0","tsx":"^4.21.0","prettier":"^3.7.0","@types/node":"^22.0.0"}
+  "name": "evolve-alife",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview",
+    "test": "tsx --test tests/*.test.ts",
+    "soak": "tsx tests/soak.ts",
+    "browser": "node tests/browser.mjs",
+    "benchmark": "node tests/benchmark.mjs",
+    "portable": "npm run build && node scripts/portable.mjs",
+    "test:portable": "node tests/portable.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "@fontsource-variable/space-grotesk": "^5.2.0",
+    "@fontsource-variable/inter": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "vite": "^7.3.0",
+    "typescript": "^5.9.0",
+    "playwright": "^1.57.0",
+    "tsx": "^4.21.0",
+    "prettier": "^3.7.0",
+    "@types/node": "^22.0.0"
+  }
 }

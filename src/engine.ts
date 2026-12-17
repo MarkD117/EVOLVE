@@ -22,7 +22,7 @@ import {
   relative,
 } from "./model";
 import { at, climate, environment, log, terrain, effect } from "./environment";
-import { genome, spawn, inherit, species } from "./genetics";
+import { genome, spawn, inherit } from "./genetics";
 import { think, Perception } from "./brain";
 import { sample } from "./stats";
 
@@ -251,7 +251,8 @@ export function reap(s: World) {
     }
   }
   s.people.length = j;
-  if (s.archive.length > 12000) s.archive.splice(0, 1000);
+  if (s.archive.length > 12000)
+    s.archive.splice(0, Math.max(1000, s.archive.length - 12000));
   if (!j && !s.extinct) {
     s.extinct = true;
     log(s, "Total extinction");
@@ -294,7 +295,7 @@ export function step(s: World) {
   reap(s);
   if (!s.extinct && s.tick % s.stride === 0) sample(s, true);
 }
-export function edit(s: World, c: Life, dna: Genome) {
+export function edit(c: Life, dna: Genome) {
   c.g = dna.g.slice();
   c.w = dna.w.slice();
   c.modified = true;
@@ -366,7 +367,7 @@ export function intervene(s: World, brush: Brush, x: number, y: number) {
     }
     if (tool === "Mutate") {
       const m = inherit(s, c, undefined, p);
-      edit(s, c, m);
+      edit(c, m);
       c.changes = m.changes;
     }
     if (!c.immortal) {
